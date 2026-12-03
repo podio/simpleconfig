@@ -15,6 +15,7 @@ Gem::Specification.new do |s|
   s.rubygems_version = "1.8.24"
   s.summary = "Simple object-oriented application settings for Ruby applications"
   s.test_files = ["test/simple_config_functional_test.rb", "test/simple_config_test.rb", "test/test_helper.rb", "test/yaml_parser_test.rb"]
+  s.add_development_dependency("test-unit")
 
   if s.respond_to? :specification_version then
     s.specification_version = 3
