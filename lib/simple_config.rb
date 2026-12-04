@@ -153,11 +153,6 @@ module SimpleConfig
       singleton_class.class_eval { define_method(name, &block) } if !respond_to?(name) || exists?(name)
     end
 
-    def singleton_class
-      class << self
-        self
-      end
-    end
   end
 
   class YAMLParser
